@@ -1,0 +1,11 @@
+# 🛡️ Audit & Security Basics
+
+## Features
+- Logs all auth, role, and citizen request events to `audit_logs`
+- Validates inputs with Zod (email, password, etc.)
+- Rate-limits login attempts to prevent brute-force
+
+## Setup
+
+```bash
+npm install express mongoose zod express-rate-limit
